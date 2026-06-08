@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>越前鋼（えちぜんはがね）｜福井・越前打刃物のギフト包丁</title>
+<meta name="description" content="700年の歴史を受け継ぐ福井・越前打刃物。一本ずつ手鍛えした、贈り物にふさわしい本格包丁を1万円台から。化粧箱・熨斗対応。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0d0f;
+    --bg2:#15151a;
+    --bg3:#1d1d23;
+    --gold:#c9a24b;
+    --gold-soft:#e0c581;
+    --copper:#b87333;
+    --text:#e9e6df;
+    --text-dim:#a5a29a;
+    --line:rgba(201,162,75,.25);
+    --serif:'Shippori Mincho', serif;
+    --sans:'Noto Sans JP', sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.9;
+    font-weight:300;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:var(--serif)}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .gold{color:var(--gold)}
+
+  /* ===== Header ===== */
+  header{
+    position:fixed;top:0;left:0;width:100%;z-index:100;
+    padding:18px 0;
+    transition:background .4s, padding .4s, border-color .4s;
+    border-bottom:1px solid transparent;
+  }
+  header.scrolled{
+    background:rgba(13,13,15,.85);
+    backdrop-filter:blur(12px);
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .logo{font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:.18em;color:#fff}
+  .logo small{display:block;font-size:9px;letter-spacing:.45em;color:var(--gold);font-weight:400;margin-top:2px}
+  .nav-links{display:flex;gap:30px;align-items:center;font-size:13px;letter-spacing:.08em;color:var(--text-dim)}
+  .nav-links a{transition:color .3s}
+  .nav-links a:hover{color:var(--gold)}
+  .btn{
+    display:inline-block;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    padding:11px 26px;
+    font-size:13px;letter-spacing:.12em;
+    border-radius:2px;
+    transition:all .35s;
+    background:transparent;
+    cursor:pointer;
+    font-family:var(--sans);
+  }
+  .btn:hover{background:var(--gold);color:#0d0d0f}
+  .btn-fill{background:var(--gold);color:#0d0d0f;border-color:var(--gold)}
+  .btn-fill:hover{background:var(--gold-soft);border-color:var(--gold-soft)}
+  .nav .btn{padding:9px 22px}
+  .menu-toggle{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;min-height:100vh;display:flex;align-items:center;
+    background:
+      linear-gradient(180deg, rgba(13,13,15,.55) 0%, rgba(13,13,15,.4) 45%, rgba(13,13,15,.95) 100%),
+      radial-gradient(circle at 70% 30%, #2a2a30, #0d0d0f 70%),
+      url('https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format&fit=crop&w=1800&q=80');
+    background-size:cover;background-position:center;
+  }
+  .hero-content{max-width:680px;padding:120px 0}
+  .eyebrow{
+    display:inline-block;font-size:12px;letter-spacing:.4em;color:var(--gold);
+    border:1px solid var(--line);padding:7px 16px;border-radius:2px;margin-bottom:30px;
+  }
+  .hero h1{
+    font-size:clamp(38px,6vw,72px);font-weight:800;line-height:1.35;color:#fff;
+    letter-spacing:.04em;margin-bottom:28px;text-shadow:0 2px 30px rgba(0,0,0,.5);
+  }
+  .hero h1 .accent{
+    background:linear-gradient(90deg,var(--gold-soft),var(--gold),var(--copper));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .hero p{font-size:clamp(15px,2vw,19px);color:var(--text);max-width:540px;margin-bottom:42px;font-weight:300}
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+  .hero-cta .btn{padding:15px 38px;font-size:14px}
+  .scroll-hint{
+    position:absolute;bottom:32px;left:50%;transform:translateX(-50%);
+    font-size:11px;letter-spacing:.3em;color:var(--text-dim);writing-mode:vertical-rl;
+  }
+  .scroll-hint::after{content:'';display:block;width:1px;height:50px;background:linear-gradient(var(--gold),transparent);margin:14px auto 0}
+
+  /* ===== Section base ===== */
+  section{padding:110px 0}
+  .sec-head{text-align:center;margin-bottom:64px}
+  .sec-head .label{font-size:12px;letter-spacing:.4em;color:var(--gold);display:block;margin-bottom:18px}
+  .sec-head h2{font-size:clamp(28px,4vw,42px);font-weight:700;color:#fff;letter-spacing:.05em;line-height:1.5}
+  .sec-head p{color:var(--text-dim);margin-top:20px;font-size:15px}
+
+  /* ===== Story ===== */
+  .story{background:linear-gradient(180deg,var(--bg),var(--bg2));}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .story-img{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/5;background:var(--bg3)}
+  .story-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05)}
+  .story-img::after{content:'七〇〇年';position:absolute;bottom:0;right:0;font-family:var(--serif);
+    font-size:80px;color:rgba(201,162,75,.15);font-weight:800;line-height:1;padding:0 14px 6px}
+  .story-text .label{font-size:12px;letter-spacing:.4em;color:var(--gold);display:block;margin-bottom:20px}
+  .story-text h2{font-size:clamp(26px,3.5vw,38px);color:#fff;font-weight:700;line-height:1.6;margin-bottom:26px}
+  .story-text p{color:var(--text-dim);margin-bottom:18px;font-size:15px}
+  .story-text .sign{font-family:var(--serif);color:var(--gold);font-size:18px;margin-top:30px;letter-spacing:.1em}
+
+  /* ===== Features ===== */
+  .features{background:var(--bg2)}
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  .feat-card{
+    background:linear-gradient(160deg,var(--bg3),var(--bg));
+    border:1px solid rgba(255,255,255,.05);border-radius:4px;padding:44px 32px;
+    transition:transform .4s, border-color .4s;
+  }
+  .feat-card:hover{transform:translateY(-8px);border-color:var(--line)}
+  .feat-num{font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.2em;margin-bottom:20px}
+  .feat-icon{width:54px;height:54px;margin-bottom:22px;stroke:var(--gold);stroke-width:1.3;fill:none}
+  .feat-card h3{font-size:21px;color:#fff;margin-bottom:14px;font-weight:600;letter-spacing:.04em}
+  .feat-card p{color:var(--text-dim);font-size:14px}
+
+  /* ===== Products ===== */
+  .products{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+  .prod-card{
+    background:var(--bg3);border-radius:4px;overflow:hidden;
+    border:1px solid rgba(255,255,255,.05);transition:transform .4s,box-shadow .4s;
+  }
+  .prod-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+  .prod-img{aspect-ratio:4/3;overflow:hidden;position:relative;background:#000}
+  .prod-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .prod-card:hover .prod-img img{transform:scale(1.07)}
+  .prod-tag{position:absolute;top:14px;left:14px;background:rgba(13,13,15,.8);color:var(--gold);
+    font-size:11px;letter-spacing:.15em;padding:5px 12px;border-radius:2px;border:1px solid var(--line)}
+  .prod-body{padding:26px 24px 30px}
+  .prod-body h3{font-family:var(--serif);font-size:22px;color:#fff;margin-bottom:8px;font-weight:600}
+  .prod-body .sub{font-size:12px;color:var(--gold);letter-spacing:.12em;margin-bottom:14px}
+  .prod-body p{font-size:13.5px;color:var(--text-dim);margin-bottom:20px;min-height:62px}
+  .prod-foot{display:flex;align-items:center;justify-content:space-between}
+  .price{font-family:var(--serif);font-size:24px;color:#fff;font-weight:600}
+  .price small{font-size:13px;color:var(--text-dim);margin-left:2px;font-weight:300}
+
+  /* ===== Gift ===== */
+  .gift{background:var(--bg);position:relative;overflow:hidden}
+  .gift-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+  .gift-text .label{font-size:12px;letter-spacing:.4em;color:var(--gold);display:block;margin-bottom:18px}
+  .gift-text h2{font-size:clamp(26px,3.5vw,38px);color:#fff;font-weight:700;line-height:1.5;margin-bottom:24px}
+  .gift-list{list-style:none;margin-top:28px}
+  .gift-list li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .gift-list svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.5;flex-shrink:0;margin-top:3px}
+  .gift-list b{color:#fff;font-weight:500;display:block;margin-bottom:2px}
+  .gift-list span{color:var(--text-dim);font-size:14px}
+  .gift-img{border-radius:4px;overflow:hidden;aspect-ratio:1/1;background:var(--bg3)}
+  .gift-img img{width:100%;height:100%;object-fit:cover}
+
+  /* ===== Voice ===== */
+  .voice{background:var(--bg2)}
+  .voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .voice-card{background:var(--bg);border:1px solid rgba(255,255,255,.05);border-radius:4px;padding:38px 30px}
+  .stars{color:var(--gold);letter-spacing:3px;margin-bottom:18px;font-size:15px}
+  .voice-card p{font-size:14px;color:var(--text);margin-bottom:22px;font-weight:300}
+  .voice-card .who{font-size:13px;color:var(--text-dim);letter-spacing:.05em}
+  .voice-card .who b{color:var(--gold);font-weight:500}
+
+  /* ===== Steps ===== */
+  .steps{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .step{text-align:center}
+  .step .n{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;margin:0 auto 20px;
+    font-family:var(--serif);font-size:24px;color:var(--gold)}
+  .step h3{font-size:17px;color:#fff;margin-bottom:10px;font-weight:600}
+  .step p{font-size:13px;color:var(--text-dim)}
+
+  /* ===== CTA / Form ===== */
+  .cta{
+    background:
+      linear-gradient(rgba(13,13,15,.9),rgba(13,13,15,.93)),
+      radial-gradient(circle at 50% 0%, #2a2118, #0d0d0f 60%);
+    text-align:center;
+  }
+  .cta h2{font-size:clamp(28px,4vw,44px);color:#fff;font-weight:700;line-height:1.5;margin-bottom:20px}
+  .cta>.wrap>p{color:var(--text-dim);max-width:560px;margin:0 auto 44px;font-size:15px}
+  .form{max-width:560px;margin:0 auto;text-align:left;background:var(--bg2);
+    border:1px solid var(--line);border-radius:6px;padding:44px}
+  .form label{display:block;font-size:13px;color:var(--text);margin-bottom:8px;letter-spacing:.05em}
+  .field{margin-bottom:24px}
+  .form input,.form select,.form textarea{
+    width:100%;background:var(--bg);border:1px solid rgba(255,255,255,.12);
+    color:var(--text);padding:13px 15px;border-radius:3px;font-family:var(--sans);font-size:14px;
+    transition:border-color .3s;
+  }
+  .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
+  .form .btn-fill{width:100%;padding:16px;font-size:15px;letter-spacing:.15em;margin-top:6px}
+  .form-note{font-size:12px;color:var(--text-dim);text-align:center;margin-top:18px}
+
+  /* ===== Footer ===== */
+  footer{background:#08080a;padding:60px 0 30px;border-top:1px solid rgba(255,255,255,.06)}
+  .foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:40px;margin-bottom:44px}
+  .foot-brand .logo{margin-bottom:16px}
+  .foot-brand p{color:var(--text-dim);font-size:13px;max-width:320px}
+  .foot-cols{display:flex;gap:60px;flex-wrap:wrap}
+  .foot-col h4{font-size:13px;color:var(--gold);letter-spacing:.15em;margin-bottom:18px}
+  .foot-col a,.foot-col p{display:block;color:var(--text-dim);font-size:13px;margin-bottom:11px;transition:color .3s}
+  .foot-col a:hover{color:var(--text)}
+  .foot-bottom{text-align:center;color:var(--text-dim);font-size:12px;padding-top:28px;border-top:1px solid rgba(255,255,255,.06);letter-spacing:.05em}
+  .foot-bottom .demo{color:var(--gold);margin-top:8px;font-size:11px}
+
+  /* ===== Reveal animation ===== */
+  .reveal{opacity:0;transform:translateY(36px);transition:opacity .9s ease, transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ===== Responsive ===== */
+  @media(max-width:900px){
+    .feat-grid,.prod-grid,.voice-grid{grid-template-columns:1fr 1fr}
+    .step-grid{grid-template-columns:1fr 1fr;gap:40px 24px}
+    .story-grid,.gift-inner{grid-template-columns:1fr;gap:44px}
+    .gift-img{aspect-ratio:16/10}
+  }
+  @media(max-width:640px){
+    section{padding:80px 0}
+    .nav-links{
+      position:fixed;top:0;right:-100%;height:100vh;width:74%;max-width:320px;
+      flex-direction:column;justify-content:center;gap:34px;font-size:16px;
+      background:rgba(13,13,15,.97);backdrop-filter:blur(10px);transition:right .4s;
+      border-left:1px solid var(--line);z-index:99;
+    }
+    .nav-links.open{right:0}
+    .menu-toggle{display:block;z-index:100}
+    .feat-grid,.prod-grid,.voice-grid,.step-grid{grid-template-columns:1fr}
+    .form{padding:30px 22px}
+    .hero-content{padding:110px 0 80px}
+    .prod-body p{min-height:0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo">越前鋼<small>ECHIZEN HAGANE</small></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#story">物語</a>
+      <a href="#features">こだわり</a>
+      <a href="#products">商品</a>
+      <a href="#gift">ギフト対応</a>
+      <a href="#voice">お客様の声</a>
+      <a href="#contact" class="btn">お問い合わせ</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニュー">☰</button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-content">
+    <span class="eyebrow">福井・越前打刃物　国指定 伝統的工芸品</span>
+    <h1>一生もの、という<br><span class="accent">贈り物。</span></h1>
+    <p>七〇〇年の鍛冶の技を、一本ずつ手で打つ。切れ味と佇まいで、大切な方の毎日に寄り添う越前の刃物を、化粧箱に納めてお届けします。</p>
+    <div class="hero-cta">
+      <a href="#products" class="btn btn-fill">商品を見る</a>
+      <a href="#gift" class="btn">ギフトについて</a>
+    </div>
+  </div>
+  <span class="scroll-hint">SCROLL</span>
+</section>
+
+<!-- ===== Story ===== -->
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div class="story-img reveal">
+      <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80" alt="鍛冶場で赤く熱した鋼を打つ職人の手元" loading="lazy">
+    </div>
+    <div class="story-text reveal">
+      <span class="label">OUR STORY</span>
+      <h2>火と槌が刻んだ、<br>七〇〇年の切れ味。</h2>
+      <p>越前打刃物は、南北朝時代に京都の刀匠が福井の地を訪れ、鎌を鍛えたことに始まると伝わります。以来、鋼を火で鍛え、槌で打ち、水で締める——その手仕事が脈々と受け継がれてきました。</p>
+      <p>越前鋼は、この産地に根ざした鍛冶職人とともに、二枚の鋼を打ち重ねる伝統の「割り込み」製法で一本ずつ仕上げています。機械では出せない刃の粘りと、研ぎ直しながら長く使える強さ。それが、贈り物にふさわしい理由です。</p>
+      <p class="sign">— 越前鋼 鍛冶頭　宮越 鉄之介</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Features ===== -->
+<section class="features" id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="label">WHY ECHIZEN HAGANE</span>
+      <h2>選ばれる、三つの理由</h2>
+      <p>道具としての実用と、贈り物としての品格。その両立を大切にしています。</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card reveal">
+        <div class="feat-num">其の一</div>
+        <svg class="feat-icon" viewBox="0 0 48 48"><path d="M6 38 L34 10 a4 4 0 0 1 6 6 L12 44 H6 Z"/><path d="M30 14 l4 4"/></svg>
+        <h3>一本ずつの手鍛え</h3>
+        <p>熟練の鍛冶職人が、鋼を火で鍛えて打ち上げる割り込み製法。刃の粘りと永切れを生みます。</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-num">其の二</div>
+        <svg class="feat-icon" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 6 v36 M6 24 h36"/><circle cx="24" cy="24" r="6"/></svg>
+        <h3>研ぎ直し一生保証</h3>
+        <p>切れ味が鈍ったら、職人が研ぎ直します。世代を超えて使える、本物の道具を。</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-num">其の三</div>
+        <svg class="feat-icon" viewBox="0 0 48 48"><rect x="8" y="16" width="32" height="24" rx="2"/><path d="M8 24 h32 M24 16 v-8 M16 8 h16 M18 4 l6 4 6-4"/></svg>
+        <h3>贈答のための化粧箱</h3>
+        <p>桐箱風の専用パッケージ・熨斗・メッセージカードに対応。そのまま手渡せる贈り物に。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Products ===== -->
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="label">LINE UP</span>
+      <h2>贈る相手に、選ぶ一本</h2>
+      <p>はじめての方への定番から、料理好きな方へ。すべて化粧箱入り・熨斗対応です。</p>
+    </div>
+    <div class="prod-grid">
+      <div class="prod-card reveal">
+        <div class="prod-img">
+          <span class="prod-tag">人気No.1</span>
+          <img src="https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format&fit=crop&w=700&q=80" alt="越前鋼 三徳包丁" loading="lazy">
+        </div>
+        <div class="prod-body">
+          <h3>三徳包丁</h3>
+          <div class="sub">SANTOKU ｜ 170mm</div>
+          <p>肉・魚・野菜のすべてに。毎日の料理に寄り添う、迷ったらこの一本。新生活や結婚祝いに。</p>
+          <div class="prod-foot">
+            <div class="price">¥12,800<small>（税込）</small></div>
+            <a href="#contact" class="btn">この商品を贈る</a>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal">
+        <div class="prod-img">
+          <span class="prod-tag">手軽な贈り物に</span>
+          <img src="https://images.unsplash.com/photo-1566454825481-9c31bd88c36c?auto=format&fit=crop&w=700&q=80" alt="越前鋼 ペティナイフ" loading="lazy">
+        </div>
+        <div class="prod-body">
+          <h3>ペティナイフ</h3>
+          <div class="sub">PETTY ｜ 135mm</div>
+          <p>果物や細かな下ごしらえに。取り回しの良い小ぶりな一本。ちょっとした贈り物やお礼に。</p>
+          <div class="prod-foot">
+            <div class="price">¥9,800<small>（税込）</small></div>
+            <a href="#contact" class="btn">この商品を贈る</a>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal">
+        <div class="prod-img">
+          <span class="prod-tag">特別な贈り物に</span>
+          <img src="https://images.unsplash.com/photo-1614961233913-a5113a4a34ed?auto=format&fit=crop&w=700&q=80" alt="越前鋼 ギフトセット" loading="lazy">
+        </div>
+        <div class="prod-body">
+          <h3>二本組ギフトセット</h3>
+          <div class="sub">GIFT SET ｜ 三徳＋ペティ</div>
+          <p>定番の二本を桐箱風の化粧箱に。結婚祝い・記念日・海外の方へのお土産にも喜ばれます。</p>
+          <div class="prod-foot">
+            <div class="price">¥19,800<small>（税込）</small></div>
+            <a href="#contact" class="btn">この商品を贈る</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Gift ===== -->
+<section class="gift" id="gift">
+  <div class="wrap gift-inner">
+    <div class="gift-text reveal">
+      <span class="label">FOR YOUR GIFT</span>
+      <h2>そのまま手渡せる、<br>贈り物のかたち。</h2>
+      <p style="color:var(--text-dim);font-size:15px">注文時にご指定いただくだけ。包装から熨斗書きまで、贈る相手を思う気持ちをかたちにします。</p>
+      <ul class="gift-list">
+        <li>
+          <svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 12h18M12 8v13M12 8 8 4M12 8l4-4"/></svg>
+          <div><b>桐箱風の専用化粧箱</b><span>すべての商品を上質なパッケージに納めてお届け（無料）。</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="1"/><path d="M4 9h16M8 5v14"/></svg>
+          <div><b>熨斗（のし）対応</b><span>御祝・内祝・御礼など、用途に合わせた熨斗を無料でお付けします。</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 8l8 5 8-5"/></svg>
+          <div><b>メッセージカード</b><span>手書き風メッセージを添えられます。直接お相手へのお届けも可能。</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+          <div><b>研ぎ直し一生保証カード同梱</b><span>贈った後も安心。長く使える証をお付けします。</span></div>
+        </li>
+      </ul>
+    </div>
+    <div class="gift-img reveal">
+      <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80" alt="化粧箱に納めたギフト包装の包丁" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ===== Voice ===== -->
+<section class="voice" id="voice">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="label">CUSTOMER VOICE</span>
+      <h2>贈った方からの声</h2>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>母の還暦祝いに三徳包丁を。「こんなに切れる包丁は初めて」と毎日使ってくれています。箱も立派で渡すときに緊張しました（笑）</p>
+        <div class="who"><b>東京都・40代</b>　／　母へのギフト</div>
+      </div>
+      <div class="voice-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>海外の友人へのお土産にセットを購入。日本の職人技として大変喜ばれました。熨斗の意味を説明したら感動していました。</p>
+        <div class="who"><b>大阪府・30代</b>　／　海外の友人へ</div>
+      </div>
+      <div class="voice-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>結婚祝いに二本組を贈りました。実用的で長く使えるものをと探していたので、研ぎ直し保証があるのも決め手でした。</p>
+        <div class="who"><b>福井県・50代</b>　／　結婚祝い</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Steps ===== -->
+<section class="steps">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="label">HOW TO ORDER</span>
+      <h2>ご注文の流れ</h2>
+    </div>
+    <div class="step-grid">
+      <div class="step reveal"><div class="n">壱</div><h3>商品を選ぶ</h3><p>贈る相手に合わせて、お好みの一本をお選びください。</p></div>
+      <div class="step reveal"><div class="n">弐</div><h3>ギフト指定</h3><p>熨斗・メッセージ・お届け先をご指定いただけます。</p></div>
+      <div class="step reveal"><div class="n">参</div><h3>職人が仕上げ</h3><p>ご注文後、刃付け・最終仕上げを行い化粧箱へ。</p></div>
+      <div class="step reveal"><div class="n">肆</div><h3>お届け</h3><p>最短3営業日で発送。直接お相手へのお届けも可能です。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA / Form ===== -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>大切な方へ、<br>一生ものの一本を。</h2>
+    <p>ご注文・ギフトのご相談はこちらから。商品やラッピングについてのご質問もお気軽にどうぞ。</p>
+    <form class="form" onsubmit="return handleSubmit(event)">
+      <div class="field">
+        <label for="name">お名前</label>
+        <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+      </div>
+      <div class="field">
+        <label for="email">メールアドレス</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+      </div>
+      <div class="field">
+        <label for="item">ご希望の商品</label>
+        <select id="item" name="item">
+          <option>三徳包丁（¥12,800）</option>
+          <option>ペティナイフ（¥9,800）</option>
+          <option>二本組ギフトセット（¥19,800）</option>
+          <option>まだ決めていない／相談したい</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="msg">ご相談・メッセージ（任意）</label>
+        <textarea id="msg" name="msg" rows="3" placeholder="のしの用途、お届け希望日など"></textarea>
+      </div>
+      <button type="submit" class="btn btn-fill">この内容で問い合わせる</button>
+      <p class="form-note">※こちらはデモ用のサンプルフォームです。実際の送信は行われません。</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#top" class="logo">越前鋼<small>ECHIZEN HAGANE</small></a>
+        <p>福井・越前の鍛冶の技を受け継ぐ、贈り物のための打刃物ブランド。一本ずつ手鍛えし、化粧箱に納めてお届けします。</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>商品</h4>
+          <a href="#products">三徳包丁</a>
+          <a href="#products">ペティナイフ</a>
+          <a href="#products">ギフトセット</a>
+        </div>
+        <div class="foot-col">
+          <h4>ご案内</h4>
+          <a href="#gift">ギフト対応</a>
+          <a href="#steps">ご注文の流れ</a>
+          <a href="#story">ブランドの物語</a>
+        </div>
+        <div class="foot-col">
+          <h4>お問い合わせ</h4>
+          <p>福井県越前市〇〇町1-2-3</p>
+          <p>TEL 0778-00-0000</p>
+          <p>平日 9:00–17:00</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 越前鋼（ECHIZEN HAGANE）All Rights Reserved.
+      <div class="demo">※ 本ページは架空のブランドによる制作サンプルです。</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Header scroll state
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile menu
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+  // Scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 3 * 0.08) + 's';
+    io.observe(el);
+  });
+
+  // Demo form
+  function handleSubmit(e){
+    e.preventDefault();
+    alert('お問い合わせありがとうございます。\n（これは制作サンプルのため、実際の送信は行われません）');
+    return false;
+  }
+</script>
+</body>
+</html>
